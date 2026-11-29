@@ -12,6 +12,14 @@ BMD rule (by daily maximum temperature):
   level 3  তীব্র তাপপ্রবাহ         40.0 - 41.9
   level 4  অতি তীব্র তাপপ্রবাহ     tmax >= 42.0
 
+BMD rainfall rule (by daily total, mm/day; added 2026-11-29 for v1.1):
+  rain_class 0  বৃষ্টি নেই                    rain < 1
+  rain_class 1  হালকা বৃষ্টি                  1 - 10
+  rain_class 2  মাঝারি বৃষ্টি                 11 - 22
+  rain_class 3  মাঝারি ধরনের ভারী বৃষ্টি      23 - 43
+  rain_class 4  ভারী বৃষ্টি                   44 - 88
+  rain_class 5  অতি ভারী বৃষ্টি               > 88
+
 Run:  python3 fetch_forecast.py [output_path]
 Default output: ./forecast.json beside this script.
 Uses the https_proxy environment variable when one is set (test VM);
@@ -46,6 +54,23 @@ def level_for(tmax):
     return 4
 
 
+def rain_class_for(rain_mm):
+    """BMD rainfall category for a daily total in mm (see header)."""
+    if rain_mm is None:
+        return None
+    if rain_mm < 1.0:
+        return 0
+    if rain_mm <= 10.0:
+        return 1
+    if rain_mm <= 22.0:
+        return 2
+    if rain_mm <= 43.0:
+        return 3
+    if rain_mm <= 88.0:
+        return 4
+    return 5
+
+
 def opener():
     proxy = os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")
     if proxy:
@@ -61,7 +86,7 @@ def fetch(districts):
         "latitude": lats,
         "longitude": lons,
         "daily": "temperature_2m_max,apparent_temperature_max,"
-                 "relative_humidity_2m_mean",
+                 "relative_humidity_2m_mean,precipitation_sum",
         "models": MODEL,
         "forecast_days": FETCH_DAYS,
         "timezone": "Asia/Dhaka",
@@ -90,6 +115,7 @@ def main():
     complete = total_days
     while complete > 0 and any(
             loc["daily"]["temperature_2m_max"][complete - 1] is None
+            or loc["daily"]["precipitation_sum"][complete - 1] is None
             for loc in raw):
         complete -= 1
     complete = min(complete, DAYS)
@@ -105,12 +131,15 @@ def main():
         days = []
         for i, date in enumerate(daily["time"]):
             tmax = daily["temperature_2m_max"][i]
+            rain = daily["precipitation_sum"][i]
             days.append({
                 "date": date,
                 "tmax": tmax,
                 "feels": daily["apparent_temperature_max"][i],
                 "humidity": daily["relative_humidity_2m_mean"][i],
                 "level": level_for(tmax),
+                "rain_mm": rain,
+                "rain_class": rain_class_for(rain),
             })
         out_districts.append({
             "id": d["id"],
