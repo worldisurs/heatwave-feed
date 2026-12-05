@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T19:29:56+06:00",
+ "generated_at": "2026-12-06T01:18:20+06:00",
  "timezone": "Asia/Dhaka",
  "source": "Open-Meteo",
  "model": "ecmwf_ifs025",
- "forecast_days": 15,
+ "forecast_days": 14,
  "districts": [
   {
    "id": "dhaka",
@@ -14,15 +14,6 @@
    "lat": 23.7104,
    "lon": 90.4074,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.8,
-     "feels": 27.9,
-     "humidity": 71,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.1,
@@ -161,15 +152,6 @@
    "lon": 90.4223,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.8,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.7,
      "feels": 25.6,
@@ -306,15 +288,6 @@
    "lat": 23.6135,
    "lon": 90.503,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.3,
-     "feels": 28.0,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.9,
@@ -453,15 +426,6 @@
    "lon": 90.7177,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.2,
-     "feels": 28.0,
-     "humidity": 77,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.0,
      "feels": 25.9,
@@ -598,15 +562,6 @@
    "lat": 23.8577,
    "lon": 90.0096,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 27.0,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 23.6,
@@ -745,15 +700,6 @@
    "lon": 90.5346,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.4,
-     "feels": 28.1,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.9,
      "feels": 25.4,
@@ -890,15 +836,6 @@
    "lat": 24.2498,
    "lon": 89.9166,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.1,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 23.9,
@@ -1037,15 +974,6 @@
    "lon": 90.7829,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.2,
-     "feels": 28.2,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.5,
      "feels": 25.4,
@@ -1182,15 +1110,6 @@
    "lat": 23.6061,
    "lon": 89.8406,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.6,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -1329,15 +1248,6 @@
    "lon": 89.6463,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.8,
-     "feels": 27.0,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 24.5,
@@ -1474,15 +1384,6 @@
    "lat": 23.171,
    "lon": 90.2094,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.5,
-     "humidity": 77,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.7,
@@ -1621,15 +1522,6 @@
    "lon": 90.35,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.5,
-     "humidity": 77,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.7,
      "feels": 25.2,
@@ -1766,15 +1658,6 @@
    "lat": 23.2235,
    "lon": 90.0604,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.2,
-     "feels": 27.8,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.7,
@@ -1913,15 +1796,6 @@
    "lon": 91.8317,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.8,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.9,
      "feels": 26.5,
@@ -2058,15 +1932,6 @@
    "lat": 23.4619,
    "lon": 91.185,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.2,
-     "feels": 28.4,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.0,
@@ -2205,15 +2070,6 @@
    "lon": 90.6543,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.4,
-     "feels": 28.2,
-     "humidity": 77,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.2,
      "feels": 26.1,
@@ -2350,15 +2206,6 @@
    "lat": 23.9746,
    "lon": 91.1123,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 27.9,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.7,
@@ -2497,15 +2344,6 @@
    "lon": 91.1,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.9,
-     "feels": 28.9,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.5,
      "feels": 26.3,
@@ -2642,15 +2480,6 @@
    "lat": 22.9443,
    "lon": 90.83,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.4,
-     "feels": 28.4,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.2,
@@ -2789,15 +2618,6 @@
    "lon": 91.3966,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.5,
-     "feels": 28.5,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.3,
      "feels": 27.1,
@@ -2934,15 +2754,6 @@
    "lat": 21.4397,
    "lon": 92.0096,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 27.4,
-     "feels": 28.5,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 26.0,
@@ -3081,15 +2892,6 @@
    "lon": 91.9701,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.5,
-     "feels": 28.4,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.3,
      "feels": 27.1,
@@ -3226,15 +3028,6 @@
    "lat": 22.6432,
    "lon": 92.1919,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 27.0,
-     "feels": 28.6,
-     "humidity": 77,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.8,
@@ -3373,15 +3166,6 @@
    "lon": 92.2195,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.8,
-     "feels": 29.2,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.8,
      "feels": 27.7,
@@ -3518,15 +3302,6 @@
    "lat": 22.8098,
    "lon": 89.5644,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.9,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.9,
@@ -3665,15 +3440,6 @@
    "lon": 89.7912,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.9,
-     "feels": 28.1,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.7,
      "feels": 26.1,
@@ -3810,15 +3576,6 @@
    "lat": 22.7082,
    "lon": 89.0718,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.5,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.9,
@@ -3957,15 +3714,6 @@
    "lon": 89.2137,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.3,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.4,
      "feels": 25.0,
@@ -4102,15 +3850,6 @@
    "lat": 23.1551,
    "lon": 89.4951,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.6,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -4249,15 +3988,6 @@
    "lon": 89.4159,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 27.5,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.2,
      "feels": 24.9,
@@ -4394,15 +4124,6 @@
    "lat": 23.542,
    "lon": 89.183,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.4,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -4541,15 +4262,6 @@
    "lon": 89.1194,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.4,
-     "feels": 26.7,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 24.8,
@@ -4686,15 +4398,6 @@
    "lat": 23.5387,
    "lon": 89.201,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.4,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -4833,15 +4536,6 @@
    "lon": 88.6303,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.4,
-     "feels": 25.8,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 24.8,
@@ -4978,15 +4672,6 @@
    "lat": 24.374,
    "lon": 88.6011,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.1,
-     "feels": 25.4,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 23.9,
@@ -5125,15 +4810,6 @@
    "lon": 88.9867,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.8,
-     "feels": 26.7,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.1,
      "feels": 24.6,
@@ -5270,15 +4946,6 @@
    "lat": 24.8042,
    "lon": 88.9488,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.8,
-     "feels": 26.5,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -5417,15 +5084,6 @@
    "lon": 88.2744,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 24.6,
-     "feels": 24.6,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 24.4,
@@ -5562,15 +5220,6 @@
    "lat": 24.0064,
    "lon": 89.2372,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 27.1,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 23.9,
@@ -5709,15 +5358,6 @@
    "lon": 89.708,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 26.4,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.2,
      "feels": 24.9,
@@ -5854,15 +5494,6 @@
    "lat": 24.851,
    "lon": 89.3711,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 26.3,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -6001,15 +5632,6 @@
    "lon": 89.0229,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 26.0,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.2,
      "feels": 24.4,
@@ -6146,15 +5768,6 @@
    "lat": 22.705,
    "lon": 90.3701,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.4,
-     "feels": 28.0,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.4,
@@ -6293,15 +5906,6 @@
    "lon": 89.9752,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.2,
-     "feels": 28.2,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.7,
      "feels": 25.8,
@@ -6438,15 +6042,6 @@
    "lat": 22.6426,
    "lon": 90.2011,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.4,
-     "feels": 28.0,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.5,
@@ -6585,15 +6180,6 @@
    "lon": 90.3458,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 28.0,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.9,
      "feels": 26.3,
@@ -6730,15 +6316,6 @@
    "lat": 22.1567,
    "lon": 90.1176,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.6,
-     "humidity": 79,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.2,
@@ -6877,15 +6454,6 @@
    "lon": 90.644,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 27.6,
-     "humidity": 79,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.9,
      "feels": 25.7,
@@ -7022,15 +6590,6 @@
    "lat": 24.899,
    "lon": 91.872,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 27.3,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.9,
@@ -7169,15 +6728,6 @@
    "lon": 91.4024,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.3,
-     "feels": 27.9,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.5,
      "feels": 26.8,
@@ -7314,15 +6864,6 @@
    "lat": 24.3804,
    "lon": 91.413,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.6,
-     "feels": 27.8,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.6,
@@ -7461,15 +7002,6 @@
    "lon": 91.7708,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 26.3,
-     "feels": 27.8,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 25.4,
      "feels": 26.4,
@@ -7606,15 +7138,6 @@
    "lat": 25.7466,
    "lon": 89.2517,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.3,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.5,
@@ -7753,15 +7276,6 @@
    "lon": 89.5435,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 26.8,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.2,
      "feels": 24.9,
@@ -7898,15 +7412,6 @@
    "lat": 25.8116,
    "lon": 89.6428,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.3,
-     "feels": 27.0,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.1,
@@ -8045,15 +7550,6 @@
    "lon": 89.4459,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.4,
-     "feels": 27.0,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.4,
      "feels": 24.8,
@@ -8190,15 +7686,6 @@
    "lat": 25.9417,
    "lon": 88.8467,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.7,
-     "feels": 26.9,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.2,
@@ -8337,15 +7824,6 @@
    "lon": 88.6378,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.7,
-     "feels": 26.6,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 24.0,
      "feels": 23.9,
@@ -8482,15 +7960,6 @@
    "lat": 26.3334,
    "lon": 88.5578,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 25.7,
-     "feels": 26.4,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.2,
@@ -8629,15 +8098,6 @@
    "lon": 88.4699,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.6,
-     "feels": 26.4,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 23.4,
@@ -8774,15 +8234,6 @@
    "lat": 24.7564,
    "lon": 90.4065,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.1,
-     "feels": 28.1,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 24.4,
@@ -8921,15 +8372,6 @@
    "lon": 89.9481,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.0,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 25.0,
@@ -9067,15 +8509,6 @@
    "lon": 90.0175,
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 25.9,
-     "feels": 27.0,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
-    {
      "date": "2026-12-06",
      "tmax": 23.9,
      "feels": 25.0,
@@ -9212,15 +8645,6 @@
    "lat": 24.8835,
    "lon": 90.729,
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 26.5,
-     "feels": 28.0,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-06",
      "tmax": 25.1,
