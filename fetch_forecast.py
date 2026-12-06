@@ -20,6 +20,13 @@ BMD rainfall rule (by daily total, mm/day; added 2026-11-29 for v1.1):
   rain_class 4  ভারী বৃষ্টি                   44 - 88
   rain_class 5  অতি ভারী বৃষ্টি               > 88
 
+Air quality (added 2026-12-06 for v1.6): one Open-Meteo Air Quality API
+call (CAMS, hourly US AQI, 2 days, Asia/Dhaka) gives each district two
+extra fields: "aqi_now" (US AQI of the current hour) and "aqi_tomorrow"
+(maximum hourly US AQI of tomorrow's calendar day). Either may be null.
+If the air-quality call fails, the weather forecast is still written with
+both fields null — the AQI data must never break the feed.
+
 Run:  python3 fetch_forecast.py [output_path]
 Default output: ./forecast.json beside this script.
 Uses the https_proxy environment variable when one is set (test VM);
@@ -30,7 +37,7 @@ import os
 import sys
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -99,6 +106,50 @@ def fetch(districts):
     return data
 
 
+def fetch_air_quality(districts):
+    """Hourly US AQI for all districts in ONE Air Quality API call."""
+    lats = ",".join(str(d["lat"]) for d in districts)
+    lons = ",".join(str(d["lon"]) for d in districts)
+    q = urllib.parse.urlencode({
+        "latitude": lats,
+        "longitude": lons,
+        "hourly": "us_aqi",
+        "forecast_days": 2,
+        "timezone": "Asia/Dhaka",
+    })
+    url = f"https://air-quality-api.open-meteo.com/v1/air-quality?{q}"
+    with opener().open(url, timeout=120) as r:
+        data = json.load(r)
+    if isinstance(data, dict):  # single-location shape, safety net
+        data = [data]
+    return data
+
+
+def aqi_values(loc, now):
+    """(aqi_now, aqi_tomorrow) for one location's hourly US AQI series.
+
+    aqi_now: the value of the current hour in Asia/Dhaka (the latest
+    non-null value at or before it). aqi_tomorrow: the maximum hourly
+    value across tomorrow's calendar day. Either may be None.
+    """
+    hourly = loc.get("hourly") or {}
+    times = hourly.get("time") or []
+    values = hourly.get("us_aqi") or []
+    now_hour = now.strftime("%Y-%m-%dT%H:00")
+    tomorrow = (now.date() + timedelta(days=1)).isoformat()
+    aqi_now = None
+    tomorrow_values = []
+    for t, v in zip(times, values):
+        if v is None:
+            continue
+        if t <= now_hour:
+            aqi_now = int(round(v))
+        if t.startswith(tomorrow):
+            tomorrow_values.append(v)
+    aqi_tomorrow = int(round(max(tomorrow_values))) if tomorrow_values else None
+    return aqi_now, aqi_tomorrow
+
+
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
         HERE, "forecast.json")
@@ -106,6 +157,19 @@ def main():
                                encoding="utf-8"))["districts"]
     raw = fetch(districts)
     assert len(raw) == len(districts), (len(raw), len(districts))
+
+    # Air quality (v1.6): a failure here must never break the weather
+    # feed, so any error leaves every district's AQI fields null.
+    now = datetime.now(TZ)
+    aqi_by_id = {}
+    try:
+        aq_raw = fetch_air_quality(districts)
+        assert len(aq_raw) == len(districts), (len(aq_raw), len(districts))
+        for d, loc in zip(districts, aq_raw):
+            aqi_by_id[d["id"]] = aqi_values(loc, now)
+        print(f"Air quality: OK for {len(aqi_by_id)} districts")
+    except Exception as e:
+        print(f"Air quality: FAILED ({e}); AQI fields will be null")
 
     # ECMWF daily values need a full calendar day of model steps. The last
     # 1-2 days of a run can be incomplete (null) and the boundary moves
@@ -141,6 +205,7 @@ def main():
                 "rain_mm": rain,
                 "rain_class": rain_class_for(rain),
             })
+        aqi_now, aqi_tomorrow = aqi_by_id.get(d["id"], (None, None))
         out_districts.append({
             "id": d["id"],
             "name_en": d["name_en"],
@@ -149,6 +214,8 @@ def main():
             "division_bn": d["division_bn"],
             "lat": d["lat"],
             "lon": d["lon"],
+            "aqi_now": aqi_now,
+            "aqi_tomorrow": aqi_tomorrow,
             "days": days,
         })
 
@@ -166,6 +233,10 @@ def main():
     print(f"Districts: {len(out_districts)}, days each: "
           f"{len(out_districts[0]['days'])}, generated_at: "
           f"{out['generated_at']}")
+    dhaka = next((d for d in out_districts if d["id"] == "dhaka"), None)
+    if dhaka is not None:
+        print(f"Dhaka AQI: now={dhaka['aqi_now']}, "
+              f"tomorrow={dhaka['aqi_tomorrow']}")
 
 
 if __name__ == "__main__":
