@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:42:57+06:00",
+ "generated_at": "2026-12-08T13:45:48+06:00",
  "timezone": "Asia/Dhaka",
  "source": "Open-Meteo",
  "model": "ecmwf_ifs025",
@@ -13,7 +13,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.7104,
    "lon": 90.4074,
-   "aqi_now": 234,
+   "aqi_now": 235,
    "aqi_tomorrow": 204,
    "days": [
     {
@@ -152,7 +152,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.9984,
    "lon": 90.4223,
-   "aqi_now": 229,
+   "aqi_now": 228,
    "aqi_tomorrow": 199,
    "days": [
     {
@@ -291,7 +291,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.6135,
    "lon": 90.503,
-   "aqi_now": 234,
+   "aqi_now": 235,
    "aqi_tomorrow": 204,
    "days": [
     {
@@ -430,7 +430,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.923,
    "lon": 90.7177,
-   "aqi_now": 223,
+   "aqi_now": 226,
    "aqi_tomorrow": 204,
    "days": [
     {
@@ -569,7 +569,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.8577,
    "lon": 90.0096,
-   "aqi_now": 227,
+   "aqi_now": 217,
    "aqi_tomorrow": 191,
    "days": [
     {
@@ -708,7 +708,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.5517,
    "lon": 90.5346,
-   "aqi_now": 234,
+   "aqi_now": 235,
    "aqi_tomorrow": 204,
    "days": [
     {
@@ -847,7 +847,7 @@
    "division_bn": "ঢাকা",
    "lat": 24.2498,
    "lon": 89.9166,
-   "aqi_now": 218,
+   "aqi_now": 213,
    "aqi_tomorrow": 191,
    "days": [
     {
@@ -986,7 +986,7 @@
    "division_bn": "ঢাকা",
    "lat": 24.4394,
    "lon": 90.7829,
-   "aqi_now": 224,
+   "aqi_now": 225,
    "aqi_tomorrow": 202,
    "days": [
     {
@@ -1125,7 +1125,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.6061,
    "lon": 89.8406,
-   "aqi_now": 238,
+   "aqi_now": 230,
    "aqi_tomorrow": 199,
    "days": [
     {
@@ -1264,7 +1264,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.7573,
    "lon": 89.6463,
-   "aqi_now": 244,
+   "aqi_now": 231,
    "aqi_tomorrow": 200,
    "days": [
     {
@@ -1403,7 +1403,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.171,
    "lon": 90.2094,
-   "aqi_now": 230,
+   "aqi_now": 233,
    "aqi_tomorrow": 206,
    "days": [
     {
@@ -1542,7 +1542,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.21,
    "lon": 90.35,
-   "aqi_now": 230,
+   "aqi_now": 233,
    "aqi_tomorrow": 206,
    "days": [
     {
@@ -1681,7 +1681,7 @@
    "division_bn": "ঢাকা",
    "lat": 23.2235,
    "lon": 90.0604,
-   "aqi_now": 245,
+   "aqi_now": 239,
    "aqi_tomorrow": 209,
    "days": [
     {
@@ -1820,7 +1820,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.3384,
    "lon": 91.8317,
-   "aqi_now": 184,
+   "aqi_now": 180,
    "aqi_tomorrow": 185,
    "days": [
     {
@@ -1959,7 +1959,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.4619,
    "lon": 91.185,
-   "aqi_now": 208,
+   "aqi_now": 212,
    "aqi_tomorrow": 201,
    "days": [
     {
@@ -2098,7 +2098,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.2271,
    "lon": 90.6543,
-   "aqi_now": 211,
+   "aqi_now": 215,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -2237,7 +2237,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.9746,
    "lon": 91.1123,
-   "aqi_now": 205,
+   "aqi_now": 206,
    "aqi_tomorrow": 197,
    "days": [
     {
@@ -2376,7 +2376,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.8667,
    "lon": 91.1,
-   "aqi_now": 211,
+   "aqi_now": 216,
    "aqi_tomorrow": 200,
    "days": [
     {
@@ -2515,7 +2515,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.9443,
    "lon": 90.83,
-   "aqi_now": 215,
+   "aqi_now": 222,
    "aqi_tomorrow": 202,
    "days": [
     {
@@ -2654,7 +2654,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.0144,
    "lon": 91.3966,
-   "aqi_now": 213,
+   "aqi_now": 217,
    "aqi_tomorrow": 201,
    "days": [
     {
@@ -2793,7 +2793,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 21.4397,
    "lon": 92.0096,
-   "aqi_now": 173,
+   "aqi_now": 171,
    "aqi_tomorrow": 172,
    "days": [
     {
@@ -2932,7 +2932,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.1079,
    "lon": 91.9701,
-   "aqi_now": 174,
+   "aqi_now": 173,
    "aqi_tomorrow": 182,
    "days": [
     {
@@ -3210,7 +3210,7 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.1953,
    "lon": 92.2195,
-   "aqi_now": 156,
+   "aqi_now": 151,
    "aqi_tomorrow": 165,
    "days": [
     {
@@ -3349,7 +3349,7 @@
    "division_bn": "খুলনা",
    "lat": 22.8098,
    "lon": 89.5644,
-   "aqi_now": 230,
+   "aqi_now": 224,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -3488,7 +3488,7 @@
    "division_bn": "খুলনা",
    "lat": 22.6566,
    "lon": 89.7912,
-   "aqi_now": 230,
+   "aqi_now": 224,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -3627,7 +3627,7 @@
    "division_bn": "খুলনা",
    "lat": 22.7082,
    "lon": 89.0718,
-   "aqi_now": 225,
+   "aqi_now": 219,
    "aqi_tomorrow": 193,
    "days": [
     {
@@ -3766,7 +3766,7 @@
    "division_bn": "খুলনা",
    "lat": 23.1697,
    "lon": 89.2137,
-   "aqi_now": 236,
+   "aqi_now": 226,
    "aqi_tomorrow": 198,
    "days": [
     {
@@ -3905,7 +3905,7 @@
    "division_bn": "খুলনা",
    "lat": 23.1551,
    "lon": 89.4951,
-   "aqi_now": 239,
+   "aqi_now": 231,
    "aqi_tomorrow": 201,
    "days": [
     {
@@ -4044,7 +4044,7 @@
    "division_bn": "খুলনা",
    "lat": 23.487,
    "lon": 89.4159,
-   "aqi_now": 244,
+   "aqi_now": 231,
    "aqi_tomorrow": 200,
    "days": [
     {
@@ -4183,7 +4183,7 @@
    "division_bn": "খুলনা",
    "lat": 23.542,
    "lon": 89.183,
-   "aqi_now": 244,
+   "aqi_now": 229,
    "aqi_tomorrow": 199,
    "days": [
     {
@@ -4322,7 +4322,7 @@
    "division_bn": "খুলনা",
    "lat": 23.9028,
    "lon": 89.1194,
-   "aqi_now": 241,
+   "aqi_now": 224,
    "aqi_tomorrow": 194,
    "days": [
     {
@@ -4461,7 +4461,7 @@
    "division_bn": "খুলনা",
    "lat": 23.5387,
    "lon": 89.201,
-   "aqi_now": 244,
+   "aqi_now": 229,
    "aqi_tomorrow": 199,
    "days": [
     {
@@ -4600,7 +4600,7 @@
    "division_bn": "খুলনা",
    "lat": 23.7769,
    "lon": 88.6303,
-   "aqi_now": 253,
+   "aqi_now": 233,
    "aqi_tomorrow": 202,
    "days": [
     {
@@ -4739,7 +4739,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.374,
    "lon": 88.6011,
-   "aqi_now": 195,
+   "aqi_now": 187,
    "aqi_tomorrow": 176,
    "days": [
     {
@@ -4878,7 +4878,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.4111,
    "lon": 88.9867,
-   "aqi_now": 195,
+   "aqi_now": 187,
    "aqi_tomorrow": 176,
    "days": [
     {
@@ -5017,7 +5017,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.8042,
    "lon": 88.9488,
-   "aqi_now": 191,
+   "aqi_now": 186,
    "aqi_tomorrow": 176,
    "days": [
     {
@@ -5156,7 +5156,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.5903,
    "lon": 88.2744,
-   "aqi_now": 183,
+   "aqi_now": 179,
    "aqi_tomorrow": 167,
    "days": [
     {
@@ -5295,7 +5295,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.0064,
    "lon": 89.2372,
-   "aqi_now": 241,
+   "aqi_now": 224,
    "aqi_tomorrow": 194,
    "days": [
     {
@@ -5434,7 +5434,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.4577,
    "lon": 89.708,
-   "aqi_now": 223,
+   "aqi_now": 212,
    "aqi_tomorrow": 187,
    "days": [
     {
@@ -5573,7 +5573,7 @@
    "division_bn": "রাজশাহী",
    "lat": 24.851,
    "lon": 89.3711,
-   "aqi_now": 206,
+   "aqi_now": 196,
    "aqi_tomorrow": 185,
    "days": [
     {
@@ -5712,7 +5712,7 @@
    "division_bn": "রাজশাহী",
    "lat": 25.0945,
    "lon": 89.0229,
-   "aqi_now": 196,
+   "aqi_now": 192,
    "aqi_tomorrow": 184,
    "days": [
     {
@@ -5851,7 +5851,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.705,
    "lon": 90.3701,
-   "aqi_now": 239,
+   "aqi_now": 243,
    "aqi_tomorrow": 216,
    "days": [
     {
@@ -5990,7 +5990,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.5797,
    "lon": 89.9752,
-   "aqi_now": 265,
+   "aqi_now": 267,
    "aqi_tomorrow": 237,
    "days": [
     {
@@ -6129,7 +6129,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.6426,
    "lon": 90.2011,
-   "aqi_now": 239,
+   "aqi_now": 243,
    "aqi_tomorrow": 216,
    "days": [
     {
@@ -6268,7 +6268,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.3683,
    "lon": 90.3458,
-   "aqi_now": 243,
+   "aqi_now": 248,
    "aqi_tomorrow": 223,
    "days": [
     {
@@ -6407,7 +6407,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.1567,
    "lon": 90.1176,
-   "aqi_now": 228,
+   "aqi_now": 231,
    "aqi_tomorrow": 205,
    "days": [
     {
@@ -6546,7 +6546,7 @@
    "division_bn": "বরিশাল",
    "lat": 22.6876,
    "lon": 90.644,
-   "aqi_now": 215,
+   "aqi_now": 222,
    "aqi_tomorrow": 202,
    "days": [
     {
@@ -6685,7 +6685,7 @@
    "division_bn": "সিলেট",
    "lat": 24.899,
    "lon": 91.872,
-   "aqi_now": 183,
+   "aqi_now": 190,
    "aqi_tomorrow": 215,
    "days": [
     {
@@ -6824,7 +6824,7 @@
    "division_bn": "সিলেট",
    "lat": 25.0689,
    "lon": 91.4024,
-   "aqi_now": 174,
+   "aqi_now": 178,
    "aqi_tomorrow": 183,
    "days": [
     {
@@ -7241,7 +7241,7 @@
    "division_bn": "রংপুর",
    "lat": 25.7466,
    "lon": 89.2517,
-   "aqi_now": 211,
+   "aqi_now": 210,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -7380,7 +7380,7 @@
    "division_bn": "রংপুর",
    "lat": 25.3297,
    "lon": 89.5435,
-   "aqi_now": 200,
+   "aqi_now": 195,
    "aqi_tomorrow": 187,
    "days": [
     {
@@ -7519,7 +7519,7 @@
    "division_bn": "রংপুর",
    "lat": 25.8116,
    "lon": 89.6428,
-   "aqi_now": 219,
+   "aqi_now": 214,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -7658,7 +7658,7 @@
    "division_bn": "রংপুর",
    "lat": 25.9172,
    "lon": 89.4459,
-   "aqi_now": 219,
+   "aqi_now": 214,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -7797,7 +7797,7 @@
    "division_bn": "রংপুর",
    "lat": 25.9417,
    "lon": 88.8467,
-   "aqi_now": 226,
+   "aqi_now": 227,
    "aqi_tomorrow": 205,
    "days": [
     {
@@ -7936,7 +7936,7 @@
    "division_bn": "রংপুর",
    "lat": 25.6274,
    "lon": 88.6378,
-   "aqi_now": 210,
+   "aqi_now": 209,
    "aqi_tomorrow": 197,
    "days": [
     {
@@ -8075,7 +8075,7 @@
    "division_bn": "রংপুর",
    "lat": 26.3334,
    "lon": 88.5578,
-   "aqi_now": 215,
+   "aqi_now": 222,
    "aqi_tomorrow": 200,
    "days": [
     {
@@ -8214,7 +8214,7 @@
    "division_bn": "রংপুর",
    "lat": 26.031,
    "lon": 88.4699,
-   "aqi_now": 208,
+   "aqi_now": 206,
    "aqi_tomorrow": 187,
    "days": [
     {
@@ -8353,7 +8353,7 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.7564,
    "lon": 90.4065,
-   "aqi_now": 233,
+   "aqi_now": 238,
    "aqi_tomorrow": 224,
    "days": [
     {
@@ -8492,7 +8492,7 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.9197,
    "lon": 89.9481,
-   "aqi_now": 226,
+   "aqi_now": 232,
    "aqi_tomorrow": 213,
    "days": [
     {
@@ -8631,7 +8631,7 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 25.0188,
    "lon": 90.0175,
-   "aqi_now": 219,
+   "aqi_now": 217,
    "aqi_tomorrow": 196,
    "days": [
     {
@@ -8770,7 +8770,7 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.8835,
    "lon": 90.729,
-   "aqi_now": 229,
+   "aqi_now": 230,
    "aqi_tomorrow": 219,
    "days": [
     {
