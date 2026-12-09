@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T20:08:56+06:00",
+ "generated_at": "2026-12-10T01:29:48+06:00",
  "timezone": "Asia/Dhaka",
  "source": "Open-Meteo",
  "model": "ecmwf_ifs025",
- "forecast_days": 15,
+ "forecast_days": 14,
  "districts": [
   {
    "id": "dhaka",
@@ -13,18 +13,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.7104,
    "lon": 90.4074,
-   "aqi_now": 178,
+   "aqi_now": 179,
    "aqi_tomorrow": 184,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.7,
-     "feels": 25.2,
-     "humidity": 63,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.0,
@@ -161,18 +152,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.9984,
    "lon": 90.4223,
-   "aqi_now": 171,
-   "aqi_tomorrow": 188,
+   "aqi_now": 174,
+   "aqi_tomorrow": 189,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.6,
-     "feels": 24.9,
-     "humidity": 66,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.6,
@@ -309,18 +291,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.6135,
    "lon": 90.503,
-   "aqi_now": 178,
+   "aqi_now": 179,
    "aqi_tomorrow": 184,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.0,
-     "feels": 26.0,
-     "humidity": 63,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.3,
@@ -457,18 +430,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.923,
    "lon": 90.7177,
-   "aqi_now": 176,
-   "aqi_tomorrow": 193,
+   "aqi_now": 180,
+   "aqi_tomorrow": 212,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.4,
-     "feels": 25.2,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.4,
@@ -605,18 +569,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.8577,
    "lon": 90.0096,
-   "aqi_now": 171,
+   "aqi_now": 173,
    "aqi_tomorrow": 183,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.8,
-     "feels": 24.9,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -753,18 +708,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.5517,
    "lon": 90.5346,
-   "aqi_now": 178,
+   "aqi_now": 179,
    "aqi_tomorrow": 184,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.0,
-     "humidity": 63,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.3,
@@ -901,18 +847,9 @@
    "division_bn": "ঢাকা",
    "lat": 24.2498,
    "lon": 89.9166,
-   "aqi_now": 164,
-   "aqi_tomorrow": 184,
+   "aqi_now": 167,
+   "aqi_tomorrow": 183,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.1,
-     "feels": 24.7,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -1049,18 +986,9 @@
    "division_bn": "ঢাকা",
    "lat": 24.4394,
    "lon": 90.7829,
-   "aqi_now": 168,
-   "aqi_tomorrow": 199,
+   "aqi_now": 177,
+   "aqi_tomorrow": 220,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.4,
-     "feels": 24.4,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -1197,18 +1125,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.6061,
    "lon": 89.8406,
-   "aqi_now": 183,
-   "aqi_tomorrow": 181,
+   "aqi_now": 180,
+   "aqi_tomorrow": 178,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.2,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.3,
@@ -1345,18 +1264,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.7573,
    "lon": 89.6463,
-   "aqi_now": 191,
-   "aqi_tomorrow": 189,
+   "aqi_now": 189,
+   "aqi_tomorrow": 187,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.3,
-     "feels": 25.3,
-     "humidity": 64,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.8,
@@ -1494,17 +1404,8 @@
    "lat": 23.171,
    "lon": 90.2094,
    "aqi_now": 182,
-   "aqi_tomorrow": 182,
+   "aqi_tomorrow": 181,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.6,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.1,
@@ -1642,17 +1543,8 @@
    "lat": 23.21,
    "lon": 90.35,
    "aqi_now": 182,
-   "aqi_tomorrow": 182,
+   "aqi_tomorrow": 181,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.6,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.1,
@@ -1789,18 +1681,9 @@
    "division_bn": "ঢাকা",
    "lat": 23.2235,
    "lon": 90.0604,
-   "aqi_now": 196,
-   "aqi_tomorrow": 193,
+   "aqi_now": 192,
+   "aqi_tomorrow": 184,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.4,
-     "feels": 26.5,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.6,
@@ -1937,18 +1820,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.3384,
    "lon": 91.8317,
-   "aqi_now": 180,
-   "aqi_tomorrow": 168,
+   "aqi_now": 165,
+   "aqi_tomorrow": 151,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.6,
-     "feels": 27.1,
-     "humidity": 66,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.3,
@@ -2085,18 +1959,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.4619,
    "lon": 91.185,
-   "aqi_now": 173,
-   "aqi_tomorrow": 177,
+   "aqi_now": 175,
+   "aqi_tomorrow": 200,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.2,
-     "feels": 26.1,
-     "humidity": 63,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.2,
@@ -2233,18 +2098,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.2271,
    "lon": 90.6543,
-   "aqi_now": 170,
-   "aqi_tomorrow": 180,
+   "aqi_now": 173,
+   "aqi_tomorrow": 181,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.6,
-     "feels": 26.2,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.6,
@@ -2381,18 +2237,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.9746,
    "lon": 91.1123,
-   "aqi_now": 174,
-   "aqi_tomorrow": 179,
+   "aqi_now": 176,
+   "aqi_tomorrow": 206,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.8,
-     "feels": 24.7,
-     "humidity": 66,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -2530,17 +2377,8 @@
    "lat": 22.8667,
    "lon": 91.1,
    "aqi_now": 164,
-   "aqi_tomorrow": 166,
+   "aqi_tomorrow": 176,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.4,
-     "feels": 26.6,
-     "humidity": 66,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.6,
@@ -2678,17 +2516,8 @@
    "lat": 22.9443,
    "lon": 90.83,
    "aqi_now": 166,
-   "aqi_tomorrow": 168,
+   "aqi_tomorrow": 170,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.9,
-     "feels": 26.2,
-     "humidity": 62,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.9,
@@ -2825,18 +2654,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.0144,
    "lon": 91.3966,
-   "aqi_now": 169,
-   "aqi_tomorrow": 178,
+   "aqi_now": 173,
+   "aqi_tomorrow": 191,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.7,
-     "feels": 26.8,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.9,
@@ -2973,18 +2793,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 21.4397,
    "lon": 92.0096,
-   "aqi_now": 165,
-   "aqi_tomorrow": 155,
+   "aqi_now": 153,
+   "aqi_tomorrow": 169,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.6,
-     "feels": 26.1,
-     "humidity": 64,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 27.9,
@@ -3121,18 +2932,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 23.1079,
    "lon": 91.9701,
-   "aqi_now": 171,
-   "aqi_tomorrow": 163,
+   "aqi_now": 161,
+   "aqi_tomorrow": 151,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.9,
-     "feels": 26.8,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.7,
@@ -3269,18 +3071,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.6432,
    "lon": 92.1919,
-   "aqi_now": 174,
-   "aqi_tomorrow": 165,
+   "aqi_now": 162,
+   "aqi_tomorrow": 152,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.2,
-     "feels": 26.0,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.2,
@@ -3417,18 +3210,9 @@
    "division_bn": "চট্টগ্রাম",
    "lat": 22.1953,
    "lon": 92.2195,
-   "aqi_now": 168,
-   "aqi_tomorrow": 159,
+   "aqi_now": 157,
+   "aqi_tomorrow": 96,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.2,
-     "feels": 26.1,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.6,
@@ -3565,18 +3349,9 @@
    "division_bn": "খুলনা",
    "lat": 22.8098,
    "lon": 89.5644,
-   "aqi_now": 186,
-   "aqi_tomorrow": 188,
+   "aqi_now": 185,
+   "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.3,
-     "feels": 27.7,
-     "humidity": 72,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.3,
@@ -3713,18 +3488,9 @@
    "division_bn": "খুলনা",
    "lat": 22.6566,
    "lon": 89.7912,
-   "aqi_now": 186,
-   "aqi_tomorrow": 188,
+   "aqi_now": 185,
+   "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 28.1,
-     "feels": 28.1,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.9,
@@ -3861,18 +3627,9 @@
    "division_bn": "খুলনা",
    "lat": 22.7082,
    "lon": 89.0718,
-   "aqi_now": 185,
-   "aqi_tomorrow": 185,
+   "aqi_now": 184,
+   "aqi_tomorrow": 188,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.3,
-     "feels": 28.2,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.1,
@@ -4009,18 +3766,9 @@
    "division_bn": "খুলনা",
    "lat": 23.1697,
    "lon": 89.2137,
-   "aqi_now": 194,
-   "aqi_tomorrow": 192,
+   "aqi_now": 191,
+   "aqi_tomorrow": 195,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.6,
-     "feels": 26.6,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.6,
@@ -4157,18 +3905,9 @@
    "division_bn": "খুলনা",
    "lat": 23.1551,
    "lon": 89.4951,
-   "aqi_now": 193,
-   "aqi_tomorrow": 191,
+   "aqi_now": 191,
+   "aqi_tomorrow": 192,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.8,
-     "feels": 26.8,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.6,
@@ -4305,18 +4044,9 @@
    "division_bn": "খুলনা",
    "lat": 23.487,
    "lon": 89.4159,
-   "aqi_now": 191,
-   "aqi_tomorrow": 189,
+   "aqi_now": 189,
+   "aqi_tomorrow": 187,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.2,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.3,
@@ -4453,18 +4183,9 @@
    "division_bn": "খুলনা",
    "lat": 23.542,
    "lon": 89.183,
-   "aqi_now": 193,
-   "aqi_tomorrow": 192,
+   "aqi_now": 192,
+   "aqi_tomorrow": 191,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.4,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.1,
@@ -4601,18 +4322,9 @@
    "division_bn": "খুলনা",
    "lat": 23.9028,
    "lon": 89.1194,
-   "aqi_now": 176,
-   "aqi_tomorrow": 189,
+   "aqi_now": 180,
+   "aqi_tomorrow": 187,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.3,
-     "feels": 25.2,
-     "humidity": 62,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.6,
@@ -4749,18 +4461,9 @@
    "division_bn": "খুলনা",
    "lat": 23.5387,
    "lon": 89.201,
-   "aqi_now": 193,
-   "aqi_tomorrow": 192,
+   "aqi_now": 192,
+   "aqi_tomorrow": 191,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.1,
-     "feels": 26.3,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.1,
@@ -4897,18 +4600,9 @@
    "division_bn": "খুলনা",
    "lat": 23.7769,
    "lon": 88.6303,
-   "aqi_now": 200,
-   "aqi_tomorrow": 200,
+   "aqi_now": 199,
+   "aqi_tomorrow": 198,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.6,
-     "feels": 26.2,
-     "humidity": 68,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.8,
@@ -5045,18 +4739,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.374,
    "lon": 88.6011,
-   "aqi_now": 155,
-   "aqi_tomorrow": 190,
+   "aqi_now": 165,
+   "aqi_tomorrow": 188,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.3,
-     "feels": 24.8,
-     "humidity": 60,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -5193,18 +4878,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.4111,
    "lon": 88.9867,
-   "aqi_now": 155,
-   "aqi_tomorrow": 190,
+   "aqi_now": 165,
+   "aqi_tomorrow": 188,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.8,
-     "feels": 23.9,
-     "humidity": 62,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -5341,18 +5017,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.8042,
    "lon": 88.9488,
-   "aqi_now": 157,
+   "aqi_now": 164,
    "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.5,
-     "feels": 23.8,
-     "humidity": 61,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -5489,18 +5156,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.5903,
    "lon": 88.2744,
-   "aqi_now": 134,
-   "aqi_tomorrow": 184,
+   "aqi_now": 154,
+   "aqi_tomorrow": 189,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.5,
-     "feels": 24.1,
-     "humidity": 63,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.0,
@@ -5637,18 +5295,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.0064,
    "lon": 89.2372,
-   "aqi_now": 176,
-   "aqi_tomorrow": 189,
+   "aqi_now": 180,
+   "aqi_tomorrow": 187,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.3,
-     "feels": 25.1,
-     "humidity": 60,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.6,
@@ -5785,18 +5434,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.4577,
    "lon": 89.708,
-   "aqi_now": 165,
-   "aqi_tomorrow": 182,
+   "aqi_now": 168,
+   "aqi_tomorrow": 183,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.6,
-     "feels": 24.4,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.9,
@@ -5933,18 +5573,9 @@
    "division_bn": "রাজশাহী",
    "lat": 24.851,
    "lon": 89.3711,
-   "aqi_now": 168,
-   "aqi_tomorrow": 187,
+   "aqi_now": 172,
+   "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.8,
-     "feels": 23.9,
-     "humidity": 60,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.3,
@@ -6081,18 +5712,9 @@
    "division_bn": "রাজশাহী",
    "lat": 25.0945,
    "lon": 89.0229,
-   "aqi_now": 179,
-   "aqi_tomorrow": 181,
+   "aqi_now": 181,
+   "aqi_tomorrow": 179,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.1,
-     "feels": 24.2,
-     "humidity": 67,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.8,
@@ -6230,17 +5852,8 @@
    "lat": 22.705,
    "lon": 90.3701,
    "aqi_now": 182,
-   "aqi_tomorrow": 182,
+   "aqi_tomorrow": 179,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.3,
-     "feels": 27.2,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.3,
@@ -6378,17 +5991,8 @@
    "lat": 22.5797,
    "lon": 89.9752,
    "aqi_now": 197,
-   "aqi_tomorrow": 198,
+   "aqi_tomorrow": 190,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.3,
-     "feels": 28.3,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.1,
@@ -6526,17 +6130,8 @@
    "lat": 22.6426,
    "lon": 90.2011,
    "aqi_now": 182,
-   "aqi_tomorrow": 182,
+   "aqi_tomorrow": 179,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.4,
-     "feels": 27.2,
-     "humidity": 65,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.4,
@@ -6673,18 +6268,9 @@
    "division_bn": "বরিশাল",
    "lat": 22.3683,
    "lon": 90.3458,
-   "aqi_now": 185,
-   "aqi_tomorrow": 186,
+   "aqi_now": 186,
+   "aqi_tomorrow": 180,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.8,
-     "feels": 27.9,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.8,
@@ -6821,18 +6407,9 @@
    "division_bn": "বরিশাল",
    "lat": 22.1567,
    "lon": 90.1176,
-   "aqi_now": 175,
-   "aqi_tomorrow": 175,
+   "aqi_now": 174,
+   "aqi_tomorrow": 176,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 27.1,
-     "feels": 28.0,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 26.1,
@@ -6970,17 +6547,8 @@
    "lat": 22.6876,
    "lon": 90.644,
    "aqi_now": 166,
-   "aqi_tomorrow": 168,
+   "aqi_tomorrow": 170,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 26.6,
-     "feels": 27.1,
-     "humidity": 71,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.3,
@@ -7117,18 +6685,9 @@
    "division_bn": "সিলেট",
    "lat": 24.899,
    "lon": 91.872,
-   "aqi_now": 211,
-   "aqi_tomorrow": 203,
+   "aqi_now": 201,
+   "aqi_tomorrow": 180,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.3,
-     "feels": 25.0,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.1,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -7265,18 +6824,9 @@
    "division_bn": "সিলেট",
    "lat": 25.0689,
    "lon": 91.4024,
-   "aqi_now": 182,
-   "aqi_tomorrow": 178,
+   "aqi_now": 177,
+   "aqi_tomorrow": 155,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.7,
-     "feels": 25.2,
-     "humidity": 73,
-     "level": 0,
-     "rain_mm": 0.1,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.2,
@@ -7413,18 +6963,9 @@
    "division_bn": "সিলেট",
    "lat": 24.3804,
    "lon": 91.413,
-   "aqi_now": 206,
-   "aqi_tomorrow": 198,
+   "aqi_now": 196,
+   "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.5,
-     "feels": 25.1,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 25.0,
@@ -7561,18 +7102,9 @@
    "division_bn": "সিলেট",
    "lat": 24.4889,
    "lon": 91.7708,
-   "aqi_now": 206,
-   "aqi_tomorrow": 198,
+   "aqi_now": 196,
+   "aqi_tomorrow": 186,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 25.3,
-     "feels": 25.5,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.8,
@@ -7709,18 +7241,9 @@
    "division_bn": "রংপুর",
    "lat": 25.7466,
    "lon": 89.2517,
-   "aqi_now": 193,
-   "aqi_tomorrow": 188,
+   "aqi_now": 187,
+   "aqi_tomorrow": 172,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.1,
-     "feels": 23.7,
-     "humidity": 76,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -7858,17 +7381,8 @@
    "lat": 25.3297,
    "lon": 89.5435,
    "aqi_now": 178,
-   "aqi_tomorrow": 179,
+   "aqi_tomorrow": 177,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.8,
-     "feels": 24.0,
-     "humidity": 69,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -8005,18 +7519,9 @@
    "division_bn": "রংপুর",
    "lat": 25.8116,
    "lon": 89.6428,
-   "aqi_now": 185,
-   "aqi_tomorrow": 182,
+   "aqi_now": 181,
+   "aqi_tomorrow": 174,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.1,
-     "feels": 24.1,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.5,
@@ -8153,18 +7658,9 @@
    "division_bn": "রংপুর",
    "lat": 25.9172,
    "lon": 89.4459,
-   "aqi_now": 185,
-   "aqi_tomorrow": 182,
+   "aqi_now": 181,
+   "aqi_tomorrow": 174,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.1,
-     "feels": 23.4,
-     "humidity": 78,
-     "level": 0,
-     "rain_mm": 0.3,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.6,
@@ -8301,18 +7797,9 @@
    "division_bn": "রংপুর",
    "lat": 25.9417,
    "lon": 88.8467,
-   "aqi_now": 191,
-   "aqi_tomorrow": 184,
+   "aqi_now": 183,
+   "aqi_tomorrow": 168,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.1,
-     "feels": 23.4,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.4,
@@ -8449,18 +7936,9 @@
    "division_bn": "রংপুর",
    "lat": 25.6274,
    "lon": 88.6378,
-   "aqi_now": 190,
-   "aqi_tomorrow": 188,
+   "aqi_now": 187,
+   "aqi_tomorrow": 172,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.4,
-     "feels": 24.1,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.7,
@@ -8597,18 +8075,9 @@
    "division_bn": "রংপুর",
    "lat": 26.3334,
    "lon": 88.5578,
-   "aqi_now": 195,
-   "aqi_tomorrow": 192,
+   "aqi_now": 191,
+   "aqi_tomorrow": 171,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 22.6,
-     "feels": 22.4,
-     "humidity": 75,
-     "level": 0,
-     "rain_mm": 0.2,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.1,
@@ -8745,18 +8214,9 @@
    "division_bn": "রংপুর",
    "lat": 26.031,
    "lon": 88.4699,
-   "aqi_now": 188,
-   "aqi_tomorrow": 185,
+   "aqi_now": 184,
+   "aqi_tomorrow": 168,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.3,
-     "feels": 23.1,
-     "humidity": 74,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.5,
@@ -8893,18 +8353,9 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.7564,
    "lon": 90.4065,
-   "aqi_now": 186,
-   "aqi_tomorrow": 219,
+   "aqi_now": 192,
+   "aqi_tomorrow": 224,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.3,
-     "feels": 24.1,
-     "humidity": 66,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.1,
@@ -9041,18 +8492,9 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.9197,
    "lon": 89.9481,
-   "aqi_now": 180,
-   "aqi_tomorrow": 199,
+   "aqi_now": 185,
+   "aqi_tomorrow": 193,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.8,
-     "feels": 23.6,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.8,
@@ -9189,18 +8631,9 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 25.0188,
    "lon": 90.0175,
-   "aqi_now": 176,
-   "aqi_tomorrow": 178,
+   "aqi_now": 178,
+   "aqi_tomorrow": 165,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 23.8,
-     "feels": 23.6,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 23.8,
@@ -9337,18 +8770,9 @@
    "division_bn": "ময়মনসিংহ",
    "lat": 24.8835,
    "lon": 90.729,
-   "aqi_now": 189,
-   "aqi_tomorrow": 208,
+   "aqi_now": 191,
+   "aqi_tomorrow": 215,
    "days": [
-    {
-     "date": "2026-12-09",
-     "tmax": 24.5,
-     "feels": 24.7,
-     "humidity": 70,
-     "level": 0,
-     "rain_mm": 0.0,
-     "rain_class": 0
-    },
     {
      "date": "2026-12-10",
      "tmax": 24.5,
